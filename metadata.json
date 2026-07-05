@@ -1,0 +1,6 @@
+{
+  "name": "Anaia Cafe",
+  "description": "An elegant, luxurious landing page for Anaia Cafe in Indiranagar, featuring European & Indian fine dining fit for royalty.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
